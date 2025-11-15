@@ -1,0 +1,21 @@
+_format_version: "3.0"
+_transform: true
+
+services:
+  - name: plagiarism-service
+    url: http://flask-app:5000
+    routes:
+      - name: plagiarism-route
+        paths:
+          - /plagiarism
+        strip_path: true
+        methods:
+          - POST
+
+
+plugins:
+  - name: rate-limiting
+    service: plagiarism-service
+    config:
+      minute: 3       # Allow 3 requests per minute
+      policy: local    # Uses Kong node memory (perfect for dev)

@@ -5,5 +5,3 @@ numpy
 joblib
 streamlit
 requests
-difflib
-flask_api

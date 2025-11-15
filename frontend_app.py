@@ -15,7 +15,7 @@ if st.button("Check Plagiarism") and original_file and submission_file:
         'submission': submission_file
     }
     try:
-        response = requests.post("http://localhost:5000/check_plagiarism", files=files)
+        response = requests.post("http://kong:8000/plagiarism/check_plagiarism", files=files)
         if response.status_code == 200:
             data=response.json()
             st.metric("Similarity Score",f"{data['similarity_score']*100:.2f}%")
