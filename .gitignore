@@ -1,0 +1,71 @@
+# -----------------------------------------
+# Python
+# -----------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Compiled / build files
+build/
+dist/
+*.egg-info/
+
+# Byte-compiled model files
+plagiarism_model.pkl
+
+# -----------------------------------------
+# Flask / Streamlit
+# -----------------------------------------
+instance/
+*.db
+*.sqlite3
+
+# -----------------------------------------
+# VSCode
+# -----------------------------------------
+.vscode/
+*.code-workspace
+
+# -----------------------------------------
+# Logs
+# -----------------------------------------
+*.log
+logs/
+nohup.out
+
+# -----------------------------------------
+# OS-specific
+# -----------------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------------
+# Docker
+# -----------------------------------------
+# Avoid committing local images / volumes / artifacts
+docker-data/
+docker-volumes/
+*.pid
+
+# -----------------------------------------
+# Environment / Secrets
+# -----------------------------------------
+*.env
+.env.*
+credentials.json
+secret.key
+
+# -----------------------------------------
+# Kong (temporary state / DB dumps)
+# -----------------------------------------
+kong/
+kong-data/
+kong-migrations/
