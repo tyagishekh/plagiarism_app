@@ -70,3 +70,6 @@ secret.key
 kong/
 kong-data/
 kong-migrations/
+
+# text files
+*.txt

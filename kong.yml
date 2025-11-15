@@ -19,3 +19,9 @@ plugins:
     config:
       minute: 3       # Allow 3 requests per minute
       policy: local    # Uses Kong node memory (perfect for dev)
+
+  - name: request-size-limiting
+    service: plagiarism-service
+    config:
+     allowed_payload_size: 1  # 1 MB in bytes
+     require_content_length: false
